@@ -1,0 +1,1020 @@
+{
+    "categories": {
+        "cat_espresso": {
+            "id": "cat_espresso",
+            "name": "Espresso",
+            "imageUrl": "https://zltqmbsqakfhqtfvvqei.supabase.co/storage/v1/object/public/product-images/categories/espresso.jpg",
+            "isActive": true,
+            "order": 1
+        },
+        "cat_latte": {
+            "id": "cat_latte",
+            "name": "Latte",
+            "imageUrl": "https://zltqmbsqakfhqtfvvqei.supabase.co/storage/v1/object/public/product-images/categories/latte.jpg",
+            "isActive": true,
+            "order": 2
+        },
+        "cat_cold_coffee": {
+            "id": "cat_cold_coffee",
+            "name": "Cold Coffee",
+            "imageUrl": "https://zltqmbsqakfhqtfvvqei.supabase.co/storage/v1/object/public/product-images/categories/cold_coffee.jpg",
+            "isActive": true,
+            "order": 3
+        },
+        "cat_special_blends": {
+            "id": "cat_special_blends",
+            "name": "Special Blends",
+            "imageUrl": "https://zltqmbsqakfhqtfvvqei.supabase.co/storage/v1/object/public/product-images/categories/special_blends.jpg",
+            "isActive": true,
+            "order": 4
+        },
+        "cat_cappuccino": {
+            "id": "cat_cappuccino",
+            "name": "Cappuccino",
+            "imageUrl": "https://zltqmbsqakfhqtfvvqei.supabase.co/storage/v1/object/public/product-images/categories/cappuccino.jpg",
+            "isActive": true,
+            "order": 5
+        },
+        "cat_mocha": {
+            "id": "cat_mocha",
+            "name": "Mocha",
+            "imageUrl": "https://zltqmbsqakfhqtfvvqei.supabase.co/storage/v1/object/public/product-images/categories/mocha.jpg",
+            "isActive": true,
+            "order": 6
+        }
+    },
+    "products": {
+        "esp_001": {
+            "id": "esp_001",
+            "name": "Classic Espresso",
+            "description": "Strong and bold espresso shot with rich crema",
+            "price": 2.50,
+            "imageUrl": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=400",
+            "coffeeType": "Espresso",
+            "milkType": null,
+            "rating": 4.5,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "esp_002": {
+            "id": "esp_002",
+            "name": "Double Espresso",
+            "description": "Double shot of pure espresso energy",
+            "price": 3.50,
+            "imageUrl": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400",
+            "coffeeType": "Espresso",
+            "milkType": null,
+            "rating": 4.6,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "esp_003": {
+            "id": "esp_003",
+            "name": "Ristretto",
+            "description": "Concentrated espresso with intense flavor",
+            "price": 3.00,
+            "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400",
+            "coffeeType": "Espresso",
+            "milkType": null,
+            "rating": 4.4,
+            "isTrending": false,
+            "isPopular": true
+        },
+        "esp_004": {
+            "id": "esp_004",
+            "name": "Lungo",
+            "description": "Extended espresso for a milder taste",
+            "price": 3.00,
+            "imageUrl": "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=400",
+            "coffeeType": "Espresso",
+            "milkType": null,
+            "rating": 4.3,
+            "isTrending": false,
+            "isPopular": false
+        },
+        "esp_005": {
+            "id": "esp_005",
+            "name": "Espresso Con Panna",
+            "description": "Espresso topped with whipped cream",
+            "price": 3.80,
+            "imageUrl": "https://images.unsplash.com/photo-1511920170033-f8396924c348?w=400",
+            "coffeeType": "Espresso",
+            "milkType": "Whole Milk",
+            "rating": 4.5,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "esp_006": {
+            "id": "esp_006",
+            "name": "Cortado",
+            "description": "Espresso cut with warm milk",
+            "price": 3.50,
+            "imageUrl": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400",
+            "coffeeType": "Espresso",
+            "milkType": "Whole Milk",
+            "rating": 4.4,
+            "isTrending": false,
+            "isPopular": true
+        },
+        "esp_007": {
+            "id": "esp_007",
+            "name": "Doppio",
+            "description": "Double shot in a single cup",
+            "price": 3.20,
+            "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400",
+            "coffeeType": "Espresso",
+            "milkType": null,
+            "rating": 4.3,
+            "isTrending": false,
+            "isPopular": false
+        },
+        "esp_008": {
+            "id": "esp_008",
+            "name": "Espresso Macchiato",
+            "description": "Espresso marked with foam",
+            "price": 3.30,
+            "imageUrl": "https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=400",
+            "coffeeType": "Espresso",
+            "milkType": "Oat Milk",
+            "rating": 4.6,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "esp_009": {
+            "id": "esp_009",
+            "name": "Caffe Americano",
+            "description": "Espresso diluted with hot water",
+            "price": 3.80,
+            "imageUrl": "https://images.unsplash.com/photo-1551030173-122aabc4489c?w=400",
+            "coffeeType": "Espresso",
+            "milkType": null,
+            "rating": 4.7,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "lat_001": {
+            "id": "lat_001",
+            "name": "Classic Latte",
+            "description": "Smooth espresso with steamed milk",
+            "price": 4.50,
+            "imageUrl": "https://images.unsplash.com/photo-1561882468-9110e03e0f78?w=400",
+            "coffeeType": "Latte",
+            "milkType": "Whole Milk",
+            "rating": 4.8,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "lat_002": {
+            "id": "lat_002",
+            "name": "Vanilla Latte",
+            "description": "Latte with sweet vanilla syrup",
+            "price": 5.00,
+            "imageUrl": "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=400",
+            "coffeeType": "Latte",
+            "milkType": "Whole Milk",
+            "rating": 4.9,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "lat_003": {
+            "id": "lat_003",
+            "name": "Caramel Latte",
+            "description": "Rich caramel flavored latte",
+            "price": 5.20,
+            "imageUrl": "https://images.unsplash.com/photo-1599639957043-f3aa5c986398?w=400",
+            "coffeeType": "Latte",
+            "milkType": "Whole Milk",
+            "rating": 4.7,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "lat_004": {
+            "id": "lat_004",
+            "name": "Hazelnut Latte",
+            "description": "Nutty hazelnut infused latte",
+            "price": 5.00,
+            "imageUrl": "https://images.unsplash.com/photo-1572286258217-aee5c4d2e52c?w=400",
+            "coffeeType": "Latte",
+            "milkType": "Almond Milk",
+            "rating": 4.6,
+            "isTrending": false,
+            "isPopular": true
+        },
+        "lat_005": {
+            "id": "lat_005",
+            "name": "Coconut Latte",
+            "description": "Tropical coconut milk latte",
+            "price": 5.30,
+            "imageUrl": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400",
+            "coffeeType": "Latte",
+            "milkType": "Coconut Milk",
+            "rating": 4.5,
+            "isTrending": false,
+            "isPopular": false
+        },
+        "lat_006": {
+            "id": "lat_006",
+            "name": "Almond Latte",
+            "description": "Creamy almond milk latte",
+            "price": 5.00,
+            "imageUrl": "https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=400",
+            "coffeeType": "Latte",
+            "milkType": "Almond Milk",
+            "rating": 4.7,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "lat_007": {
+            "id": "lat_007",
+            "name": "Oat Milk Latte",
+            "description": "Smooth oat milk latte",
+            "price": 5.20,
+            "imageUrl": "https://images.unsplash.com/photo-1534778101976-62847782c213?w=400",
+            "coffeeType": "Latte",
+            "milkType": "Oat Milk",
+            "rating": 4.8,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "lat_008": {
+            "id": "lat_008",
+            "name": "Soy Latte",
+            "description": "Plant-based soy milk latte",
+            "price": 4.80,
+            "imageUrl": "https://images.unsplash.com/photo-1511920170033-f8396924c348?w=400",
+            "coffeeType": "Latte",
+            "milkType": "Soy Milk",
+            "rating": 4.4,
+            "isTrending": false,
+            "isPopular": false
+        },
+        "lat_009": {
+            "id": "lat_009",
+            "name": "Iced Latte",
+            "description": "Chilled latte over ice",
+            "price": 5.00,
+            "imageUrl": "https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=400",
+            "coffeeType": "Latte",
+            "milkType": "Whole Milk",
+            "rating": 4.9,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "cold_001": {
+            "id": "cold_001",
+            "name": "Iced Americano",
+            "description": "Refreshing cold americano",
+            "price": 4.00,
+            "imageUrl": "https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=400",
+            "coffeeType": "Cold Coffee",
+            "milkType": null,
+            "rating": 4.6,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "cold_002": {
+            "id": "cold_002",
+            "name": "Cold Brew",
+            "description": "Smooth cold-brewed coffee",
+            "price": 4.50,
+            "imageUrl": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400",
+            "coffeeType": "Cold Coffee",
+            "milkType": null,
+            "rating": 4.8,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "cold_003": {
+            "id": "cold_003",
+            "name": "Iced Cappuccino",
+            "description": "Cold cappuccino with foam",
+            "price": 4.80,
+            "imageUrl": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400",
+            "coffeeType": "Cold Coffee",
+            "milkType": "Whole Milk",
+            "rating": 4.5,
+            "isTrending": false,
+            "isPopular": true
+        },
+        "cold_004": {
+            "id": "cold_004",
+            "name": "Frappuccino",
+            "description": "Blended ice coffee drink",
+            "price": 5.50,
+            "imageUrl": "https://images.unsplash.com/photo-1562155618-e1a8bc2eb04f?w=400",
+            "coffeeType": "Cold Coffee",
+            "milkType": "Whole Milk",
+            "rating": 4.9,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "cold_005": {
+            "id": "cold_005",
+            "name": "Iced Mocha",
+            "description": "Chocolate iced coffee",
+            "price": 5.20,
+            "imageUrl": "https://images.unsplash.com/photo-1578374173705-0ec3f7f0d6e7?w=400",
+            "coffeeType": "Cold Coffee",
+            "milkType": "Whole Milk",
+            "rating": 4.7,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "cold_006": {
+            "id": "cold_006",
+            "name": "Nitro Cold Brew",
+            "description": "Nitrogen-infused cold brew",
+            "price": 5.80,
+            "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400",
+            "coffeeType": "Cold Coffee",
+            "milkType": null,
+            "rating": 4.8,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "cold_007": {
+            "id": "cold_007",
+            "name": "Iced Vanilla Latte",
+            "description": "Cold vanilla flavored latte",
+            "price": 5.00,
+            "imageUrl": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400",
+            "coffeeType": "Cold Coffee",
+            "milkType": "Oat Milk",
+            "rating": 4.6,
+            "isTrending": false,
+            "isPopular": true
+        },
+        "cold_008": {
+            "id": "cold_008",
+            "name": "Affogato",
+            "description": "Espresso over vanilla ice cream",
+            "price": 6.00,
+            "imageUrl": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400",
+            "coffeeType": "Cold Coffee",
+            "milkType": null,
+            "rating": 4.9,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "cold_009": {
+            "id": "cold_009",
+            "name": "Coffee Smoothie",
+            "description": "Blended coffee smoothie",
+            "price": 5.50,
+            "imageUrl": "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=400",
+            "coffeeType": "Cold Coffee",
+            "milkType": "Almond Milk",
+            "rating": 4.5,
+            "isTrending": false,
+            "isPopular": false
+        },
+        "blend_001": {
+            "id": "blend_001",
+            "name": "House Blend",
+            "description": "Our signature coffee blend",
+            "price": 4.20,
+            "imageUrl": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=400",
+            "coffeeType": "Special Blends",
+            "milkType": "Whole Milk",
+            "rating": 4.7,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "blend_002": {
+            "id": "blend_002",
+            "name": "Dark Roast",
+            "description": "Bold and intense dark roast",
+            "price": 4.50,
+            "imageUrl": "https://images.unsplash.com/photo-1511920170033-f8396924c348?w=400",
+            "coffeeType": "Special Blends",
+            "milkType": null,
+            "rating": 4.6,
+            "isTrending": false,
+            "isPopular": true
+        },
+        "blend_003": {
+            "id": "blend_003",
+            "name": "Light Roast",
+            "description": "Smooth and mild light roast",
+            "price": 4.20,
+            "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400",
+            "coffeeType": "Special Blends",
+            "milkType": null,
+            "rating": 4.4,
+            "isTrending": false,
+            "isPopular": false
+        },
+        "blend_004": {
+            "id": "blend_004",
+            "name": "Decaf Blend",
+            "description": "Full flavor without caffeine",
+            "price": 4.00,
+            "imageUrl": "https://images.unsplash.com/photo-1551030173-122aabc4489c?w=400",
+            "coffeeType": "Special Blends",
+            "milkType": "Soy Milk",
+            "rating": 4.3,
+            "isTrending": false,
+            "isPopular": false
+        },
+        "blend_005": {
+            "id": "blend_005",
+            "name": "Organic Blend",
+            "description": "Certified organic coffee",
+            "price": 5.00,
+            "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400",
+            "coffeeType": "Special Blends",
+            "milkType": "Oat Milk",
+            "rating": 4.8,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "blend_006": {
+            "id": "blend_006",
+            "name": "Ethiopian Blend",
+            "description": "Exotic Ethiopian coffee beans",
+            "price": 5.50,
+            "imageUrl": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400",
+            "coffeeType": "Special Blends",
+            "milkType": null,
+            "rating": 4.9,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "blend_007": {
+            "id": "blend_007",
+            "name": "Colombian Blend",
+            "description": "Rich Colombian coffee",
+            "price": 5.20,
+            "imageUrl": "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=400",
+            "coffeeType": "Special Blends",
+            "milkType": "Whole Milk",
+            "rating": 4.7,
+            "isTrending": false,
+            "isPopular": true
+        },
+        "blend_008": {
+            "id": "blend_008",
+            "name": "Brazilian Blend",
+            "description": "Smooth Brazilian beans",
+            "price": 5.00,
+            "imageUrl": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400",
+            "coffeeType": "Special Blends",
+            "milkType": "Almond Milk",
+            "rating": 4.6,
+            "isTrending": false,
+            "isPopular": false
+        },
+        "blend_009": {
+            "id": "blend_009",
+            "name": "Premium Blend",
+            "description": "Our finest coffee selection",
+            "price": 6.50,
+            "imageUrl": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400",
+            "coffeeType": "Special Blends",
+            "milkType": "Oat Milk",
+            "rating": 4.9,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "cap_001": {
+            "id": "cap_001",
+            "name": "Classic Cappuccino",
+            "description": "Perfect balance of espresso and foam",
+            "price": 4.20,
+            "imageUrl": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400",
+            "coffeeType": "Cappuccino",
+            "milkType": "Whole Milk",
+            "rating": 4.8,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "cap_002": {
+            "id": "cap_002",
+            "name": "Vanilla Cappuccino",
+            "description": "Sweet vanilla cappuccino",
+            "price": 4.80,
+            "imageUrl": "https://images.unsplash.com/photo-1534778101976-62847782c213?w=400",
+            "coffeeType": "Cappuccino",
+            "milkType": "Whole Milk",
+            "rating": 4.7,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "cap_003": {
+            "id": "cap_003",
+            "name": "Caramel Cappuccino",
+            "description": "Rich caramel cappuccino",
+            "price": 5.00,
+            "imageUrl": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400",
+            "coffeeType": "Cappuccino",
+            "milkType": "Almond Milk",
+            "rating": 4.6,
+            "isTrending": false,
+            "isPopular": true
+        },
+        "cap_004": {
+            "id": "cap_004",
+            "name": "Hazelnut Cappuccino",
+            "description": "Nutty hazelnut cappuccino",
+            "price": 4.80,
+            "imageUrl": "https://images.unsplash.com/photo-1572286258217-aee5c4d2e52c?w=400",
+            "coffeeType": "Cappuccino",
+            "milkType": "Oat Milk",
+            "rating": 4.5,
+            "isTrending": false,
+            "isPopular": false
+        },
+        "cap_005": {
+            "id": "cap_005",
+            "name": "Mocha Cappuccino",
+            "description": "Chocolate infused cappuccino",
+            "price": 5.20,
+            "imageUrl": "https://images.unsplash.com/photo-1578374173705-0ec3f7f0d6e7?w=400",
+            "coffeeType": "Cappuccino",
+            "milkType": "Whole Milk",
+            "rating": 4.7,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "cap_006": {
+            "id": "cap_006",
+            "name": "Iced Cappuccino",
+            "description": "Refreshing cold cappuccino",
+            "price": 4.50,
+            "imageUrl": "https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=400",
+            "coffeeType": "Cappuccino",
+            "milkType": "Soy Milk",
+            "rating": 4.6,
+            "isTrending": false,
+            "isPopular": true
+        },
+        "moc_001": {
+            "id": "moc_001",
+            "name": "Classic Mocha",
+            "description": "Rich chocolate and espresso blend",
+            "price": 5.00,
+            "imageUrl": "https://images.unsplash.com/photo-1578374173705-0ec3f7f0d6e7?w=400",
+            "coffeeType": "Mocha",
+            "milkType": "Whole Milk",
+            "rating": 4.8,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "moc_002": {
+            "id": "moc_002",
+            "name": "White Chocolate Mocha",
+            "description": "Sweet white chocolate mocha",
+            "price": 5.50,
+            "imageUrl": "https://images.unsplash.com/photo-1562155618-e1a8bc2eb04f?w=400",
+            "coffeeType": "Mocha",
+            "milkType": "Whole Milk",
+            "rating": 4.9,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "moc_003": {
+            "id": "moc_003",
+            "name": "Dark Chocolate Mocha",
+            "description": "Intense dark chocolate mocha",
+            "price": 5.30,
+            "imageUrl": "https://images.unsplash.com/photo-1599639957043-f3aa5c986398?w=400",
+            "coffeeType": "Mocha",
+            "milkType": "Almond Milk",
+            "rating": 4.7,
+            "isTrending": false,
+            "isPopular": true
+        },
+        "moc_004": {
+            "id": "moc_004",
+            "name": "Peppermint Mocha",
+            "description": "Refreshing peppermint chocolate",
+            "price": 5.50,
+            "imageUrl": "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=400",
+            "coffeeType": "Mocha",
+            "milkType": "Oat Milk",
+            "rating": 4.6,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "moc_005": {
+            "id": "moc_005",
+            "name": "Iced Mocha",
+            "description": "Cold chocolate coffee delight",
+            "price": 5.20,
+            "imageUrl": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400",
+            "coffeeType": "Mocha",
+            "milkType": "Whole Milk",
+            "rating": 4.8,
+            "isTrending": true,
+            "isPopular": true
+        },
+        "moc_006": {
+            "id": "moc_006",
+            "name": "Caramel Mocha",
+            "description": "Chocolate and caramel fusion",
+            "price": 5.80,
+            "imageUrl": "https://images.unsplash.com/photo-1534778101976-62847782c213?w=400",
+            "coffeeType": "Mocha",
+            "milkType": "Soy Milk",
+            "rating": 4.7,
+            "isTrending": false,
+            "isPopular": true
+        }
+    },
+    "banners": {
+        "banner_top_001": {
+            "id": "banner_top_001",
+            "title": "New Arrivals",
+            "subtitle": "Try Our Latest Blends",
+            "imageUrl": "https://zltqmbsqakfhqtfvvqei.supabase.co/storage/v1/object/public/product-images/banners/top_banner_1.jpg",
+            "actionUrl": null,
+            "isActive": true,
+            "position": "top",
+            "order": 1
+        },
+        "banner_top_002": {
+            "id": "banner_top_002",
+            "title": "Special Offer",
+            "subtitle": "20% Off on All Lattes",
+            "imageUrl": "https://zltqmbsqakfhqtfvvqei.supabase.co/storage/v1/object/public/product-images/banners/top_banner_2.jpg",
+            "actionUrl": null,
+            "isActive": false,
+            "position": "top",
+            "order": 2
+        },
+        "banner_bottom_001": {
+            "id": "banner_bottom_001",
+            "title": "Brew Dream Coffee",
+            "subtitle": "Freshly Brewed Happiness",
+            "imageUrl": "https://zltqmbsqakfhqtfvvqei.supabase.co/storage/v1/object/public/product-images/banners/bottom_banner_1.jpg",
+            "actionUrl": null,
+            "isActive": true,
+            "position": "bottom",
+            "order": 1
+        },
+        "banner_bottom_002": {
+            "id": "banner_bottom_002",
+            "title": "Cold Brew Season",
+            "subtitle": "Beat the Heat with Our Cold Brews",
+            "imageUrl": "https://zltqmbsqakfhqtfvvqei.supabase.co/storage/v1/object/public/product-images/banners/bottom_banner_2.jpg",
+            "actionUrl": null,
+            "isActive": true,
+            "position": "bottom",
+            "order": 2
+        }
+    },
+    "users": {
+        "user_001": {
+            "uid": "user_001",
+            "email": "john.doe@example.com",
+            "displayName": "John Doe",
+            "phoneNumber": "+1234567890",
+            "createdAt": "2024-01-15T10:00:00Z",
+            "addresses": [
+                {
+                    "id": "addr_001",
+                    "label": "Home",
+                    "street": "123 Coffee Street",
+                    "city": "Seattle",
+                    "state": "WA",
+                    "zipCode": "98101",
+                    "country": "USA",
+                    "isDefault": true
+                },
+                {
+                    "id": "addr_002",
+                    "label": "Work",
+                    "street": "456 Business Ave",
+                    "city": "Seattle",
+                    "state": "WA",
+                    "zipCode": "98102",
+                    "country": "USA",
+                    "isDefault": false
+                }
+            ]
+        },
+        "user_002": {
+            "uid": "user_002",
+            "email": "jane.smith@example.com",
+            "displayName": "Jane Smith",
+            "phoneNumber": "+1234567891",
+            "createdAt": "2024-01-16T11:30:00Z",
+            "addresses": [
+                {
+                    "id": "addr_003",
+                    "label": "Home",
+                    "street": "789 Latte Lane",
+                    "city": "Portland",
+                    "state": "OR",
+                    "zipCode": "97201",
+                    "country": "USA",
+                    "isDefault": true
+                }
+            ]
+        },
+        "user_003": {
+            "uid": "user_003",
+            "email": "mike.wilson@example.com",
+            "displayName": "Mike Wilson",
+            "phoneNumber": "+1234567892",
+            "createdAt": "2024-01-17T09:15:00Z",
+            "addresses": [
+                {
+                    "id": "addr_004",
+                    "label": "Home",
+                    "street": "321 Espresso Drive",
+                    "city": "San Francisco",
+                    "state": "CA",
+                    "zipCode": "94102",
+                    "country": "USA",
+                    "isDefault": true
+                }
+            ]
+        }
+    },
+    "orders": {
+        "order_001": {
+            "id": "order_001",
+            "userId": "user_001",
+            "items": [
+                {
+                    "productId": "esp_001",
+                    "productName": "Classic Espresso",
+                    "quantity": 2,
+                    "price": 2.50,
+                    "size": "Medium",
+                    "sugar": "Normal",
+                    "ice": "No Ice",
+                    "imageUrl": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=400"
+                },
+                {
+                    "productId": "lat_001",
+                    "productName": "Classic Latte",
+                    "quantity": 1,
+                    "price": 4.50,
+                    "size": "Large",
+                    "sugar": "Less Sugar",
+                    "ice": "No Ice",
+                    "imageUrl": "https://images.unsplash.com/photo-1561882468-9110e03e0f78?w=400"
+                }
+            ],
+            "address": {
+                "id": "addr_001",
+                "label": "Home",
+                "street": "123 Coffee Street",
+                "city": "Seattle",
+                "state": "WA",
+                "zipCode": "98101",
+                "country": "USA"
+            },
+            "deliveryType": "homeDelivery",
+            "paymentMethod": "Credit Card",
+            "totalAmount": 9.50,
+            "status": "completed",
+            "orderDate": "2024-01-15T14:30:00Z",
+            "deliveryTime": "2024-01-15T15:00:00Z",
+            "notes": "Please ring the doorbell"
+        },
+        "order_002": {
+            "id": "order_002",
+            "userId": "user_001",
+            "items": [
+                {
+                    "productId": "cold_002",
+                    "productName": "Cold Brew",
+                    "quantity": 1,
+                    "price": 4.50,
+                    "size": "Large",
+                    "sugar": "Normal",
+                    "ice": "Regular Ice",
+                    "imageUrl": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400"
+                }
+            ],
+            "address": {
+                "id": "addr_002",
+                "label": "Work",
+                "street": "456 Business Ave",
+                "city": "Seattle",
+                "state": "WA",
+                "zipCode": "98102",
+                "country": "USA"
+            },
+            "deliveryType": "pickup",
+            "paymentMethod": "Cash on Delivery",
+            "totalAmount": 4.50,
+            "status": "pending",
+            "orderDate": "2024-01-16T10:00:00Z",
+            "deliveryTime": null,
+            "notes": null
+        },
+        "order_003": {
+            "id": "order_003",
+            "userId": "user_002",
+            "items": [
+                {
+                    "productId": "lat_002",
+                    "productName": "Vanilla Latte",
+                    "quantity": 2,
+                    "price": 5.00,
+                    "size": "Medium",
+                    "sugar": "Extra Sugar",
+                    "ice": "No Ice",
+                    "imageUrl": "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=400"
+                },
+                {
+                    "productId": "moc_001",
+                    "productName": "Classic Mocha",
+                    "quantity": 1,
+                    "price": 5.00,
+                    "size": "Large",
+                    "sugar": "Normal",
+                    "ice": "No Ice",
+                    "imageUrl": "https://images.unsplash.com/photo-1578374173705-0ec3f7f0d6e7?w=400"
+                }
+            ],
+            "address": {
+                "id": "addr_003",
+                "label": "Home",
+                "street": "789 Latte Lane",
+                "city": "Portland",
+                "state": "OR",
+                "zipCode": "97201",
+                "country": "USA"
+            },
+            "deliveryType": "homeDelivery",
+            "paymentMethod": "Credit Card",
+            "totalAmount": 15.00,
+            "status": "completed",
+            "orderDate": "2024-01-16T16:45:00Z",
+            "deliveryTime": "2024-01-16T17:15:00Z",
+            "notes": "Leave at the door"
+        },
+        "order_004": {
+            "id": "order_004",
+            "userId": "user_003",
+            "items": [
+                {
+                    "productId": "cold_004",
+                    "productName": "Frappuccino",
+                    "quantity": 1,
+                    "price": 5.50,
+                    "size": "Large",
+                    "sugar": "Normal",
+                    "ice": "Extra Ice",
+                    "imageUrl": "https://images.unsplash.com/photo-1562155618-e1a8bc2eb04f?w=400"
+                }
+            ],
+            "address": {
+                "id": "addr_004",
+                "label": "Home",
+                "street": "321 Espresso Drive",
+                "city": "San Francisco",
+                "state": "CA",
+                "zipCode": "94102",
+                "country": "USA"
+            },
+            "deliveryType": "pickup",
+            "paymentMethod": "Cash on Delivery",
+            "totalAmount": 5.50,
+            "status": "pending",
+            "orderDate": "2024-01-17T12:20:00Z",
+            "deliveryTime": null,
+            "notes": null
+        },
+        "order_005": {
+            "id": "order_005",
+            "userId": "user_002",
+            "items": [
+                {
+                    "productId": "cap_001",
+                    "productName": "Classic Cappuccino",
+                    "quantity": 3,
+                    "price": 4.20,
+                    "size": "Medium",
+                    "sugar": "Less Sugar",
+                    "ice": "No Ice",
+                    "imageUrl": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400"
+                }
+            ],
+            "address": {
+                "id": "addr_003",
+                "label": "Home",
+                "street": "789 Latte Lane",
+                "city": "Portland",
+                "state": "OR",
+                "zipCode": "97201",
+                "country": "USA"
+            },
+            "deliveryType": "homeDelivery",
+            "paymentMethod": "Credit Card",
+            "totalAmount": 12.60,
+            "status": "cancelled",
+            "orderDate": "2024-01-17T08:00:00Z",
+            "deliveryTime": null,
+            "notes": "Changed my mind"
+        }
+    },
+    "favorites": {
+        "user_001": {
+            "esp_001": true,
+            "lat_001": true,
+            "cold_002": true,
+            "moc_001": true
+        },
+        "user_002": {
+            "lat_002": true,
+            "cap_001": true,
+            "moc_002": true
+        },
+        "user_003": {
+            "cold_004": true,
+            "blend_006": true,
+            "esp_002": true
+        }
+    },
+    "cart": {
+        "user_001": {
+            "items": [
+                {
+                    "productId": "esp_005",
+                    "productName": "Espresso Con Panna",
+                    "quantity": 1,
+                    "price": 3.80,
+                    "size": "Medium",
+                    "sugar": "Normal",
+                    "ice": "No Ice",
+                    "imageUrl": "https://images.unsplash.com/photo-1511920170033-f8396924c348?w=400"
+                }
+            ]
+        },
+        "user_002": {
+            "items": [
+                {
+                    "productId": "cold_006",
+                    "productName": "Nitro Cold Brew",
+                    "quantity": 2,
+                    "price": 5.80,
+                    "size": "Large",
+                    "sugar": "No Sugar",
+                    "ice": "Regular Ice",
+                    "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400"
+                },
+                {
+                    "productId": "lat_003",
+                    "productName": "Caramel Latte",
+                    "quantity": 1,
+                    "price": 5.20,
+                    "size": "Medium",
+                    "sugar": "Extra Sugar",
+                    "ice": "No Ice",
+                    "imageUrl": "https://images.unsplash.com/photo-1599639957043-f3aa5c986398?w=400"
+                }
+            ]
+        }
+    },
+    "reviews": {
+        "esp_001": {
+            "review_001": {
+                "userId": "user_001",
+                "userName": "John Doe",
+                "rating": 5,
+                "comment": "Best espresso I've ever had! Strong and flavorful.",
+                "createdAt": "2024-01-15T15:30:00Z"
+            },
+            "review_002": {
+                "userId": "user_003",
+                "userName": "Mike Wilson",
+                "rating": 4,
+                "comment": "Great espresso, perfect for mornings.",
+                "createdAt": "2024-01-17T09:00:00Z"
+            }
+        },
+        "lat_001": {
+            "review_003": {
+                "userId": "user_001",
+                "userName": "John Doe",
+                "rating": 5,
+                "comment": "Smooth and creamy, love it!",
+                "createdAt": "2024-01-15T16:00:00Z"
+            }
+        },
+        "cold_002": {
+            "review_004": {
+                "userId": "user_002",
+                "userName": "Jane Smith",
+                "rating": 5,
+                "comment": "Perfect for hot summer days!",
+                "createdAt": "2024-01-16T12:00:00Z"
+            }
+        },
+        "moc_001": {
+            "review_005": {
+                "userId": "user_002",
+                "userName": "Jane Smith",
+                "rating": 5,
+                "comment": "Chocolate heaven! Highly recommend.",
+                "createdAt": "2024-01-16T17:30:00Z"
+            }
+        }
+    }
+}
